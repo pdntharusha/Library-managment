@@ -1,57 +1,71 @@
-# Library Management System 📚🎬
+<div align="center">
 
-The Library Management System is a Python application designed to manage various library resources. It utilizes basic Python programming concepts and object-oriented programming to handle resources like books, magazines, educational DVDs, and lecture CDs efficiently.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:f59e0b,100:0d1117&height=200&section=header&text=Library%20Management&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Python%20OOP%20console%20application&descAlignY=58&descSize=16" width="100%"/>
 
-## Features ✨
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=f59e0b&center=true&vCenter=true&width=600&lines=Books%20%F0%9F%93%9A;Magazines%20%F0%9F%93%B0;Educational%20DVDs%20%F0%9F%92%BF;Lecture%20CDs%20%F0%9F%8E%B6" alt="typing"/></a>
 
-- **Add Resources**: Easily add new books, magazines, educational DVDs, and lecture CDs. 📖📚💿🎶
-- **Remove Resources**: Remove resources from the system as needed. 🗑️
-- **Update Resources**: Update details of existing resources. 🔄
-- **Filter Resources**: Search and filter resources by type and subject. 🔍
+<br/>
 
-## Technologies Used 💻
+<img src="https://img.shields.io/badge/Python%203-3776ab?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/OOP-ffd43b?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/CLI-4eaa25?style=for-the-badge&logo=gnubash&logoColor=white"/>
 
-- **Python**: For implementing the core functionality.
-- **Object-Oriented Programming (OOP)**: To create and manage resource classes.
-- **Lists**: For storing and organizing resources.
-- **Text-Based Interface**: For user interactions and management.
+</div>
 
-## Getting Started 🚀
+## ✨ About
 
-### Prerequisites
+The **Library Management System** is a Python program that uses object-oriented programming to manage a library's books, magazines, educational DVDs and lecture CDs. Resources are modelled as classes, stored in lists and managed through a simple text menu.
 
-- Python installed on your system.
+## 🚀 Features
 
-### Installation
+- ➕ **Add** a new resource — Book, Magazine, Educational DVD or Lecture CD
+- 🗑️ **Remove** a resource from the system
+- ✅ **Available / ❌ Unavailable** resource lists
+- 🔄 **Update** resource details
+- 🔍 **Filter by subject** — Science, History or Literature
+- 🛡️ Input validation (e.g. book format must be *Hardcover* or *Paperback*)
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/pdntharusha/library-management-system.git
-    ```
+## 🖥️ Menu
 
-2. Navigate to the project directory:
-    ```bash
-    cd library-management-system
-    ```
+```text
+1. Add a new resource to the Library system.
+2. Remove a resource from the Library system.
+3. Available Resources.
+4. Unavailable Resources.
+5. update Resources.
+6. filter by subjects
+10. Quit
+```
 
-3. Run the application:
-    ```bash
-    Library managment system.py
-    ```
+## 🛠️ Getting started
 
-## Usage 🖥️
+```bash
+git clone https://github.com/pdntharusha/Library-managment.git
+cd Library-managment
+python "Library managment system.py"
+```
 
-- Interact with the system through the text-based interface.
-- Use the provided options to manage resources, including adding, removing, updating, and filtering.
+## 📁 Project structure
 
-## Contributing 🤝
+```
+Library-managment/
+├── Library managment system.py   # main menu & library logic
+├── Books_class.py
+├── Magazine_class.py
+├── Educational_DVD_class.py
+└── Lecture_CD_class.py
+```
 
-Contributions are welcome! Please fork this repository and submit a pull request.
+---
 
-## License 📜
+<div align="center">
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+### 👨‍💻 Author
 
-## Contact 📧
+**Nimesh Tharusha** · [@pdntharusha](https://github.com/pdntharusha) · 📧 pdntharusha@gmail.com
 
-For any inquiries, please contact pdntharusha@gmail.com.
+Released under the [MIT License](LICENSE).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:f59e0b,100:0d1117&height=110&section=footer" width="100%"/>
+
+</div>
